@@ -1,4 +1,4 @@
-# MMFR Reproducibility Package
+# MMFR Reproducibility
 
 Reproducibility materials for the Environmental Science & Technology (ES&T)
 manuscript evaluating a multi-tier global air quality forecasting framework
