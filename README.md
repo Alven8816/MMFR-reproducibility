@@ -41,7 +41,7 @@ It does **not** include:
 - Supplementary figures, tables, or scripts (out of scope for this package;
   see the journal's supplementary materials for those).
 
-## How the data in `data/figure_data/` was derived, and why it's safe to share
+## How the data in `data/figure_data/` was derived
 
 Figures 4-6 were always computed from statistics already pooled across many
 stations (by continent, urbanicity class, or forecast threshold/regime), so
