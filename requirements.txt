@@ -1,0 +1,14 @@
+# Software dependencies for MMFR-reproducibility
+#
+# R version used for development/testing: R 4.5.1
+#
+# Install with:
+#   Rscript -e 'install.packages(c("data.table","ggplot2","scales","cowplot","sf","rnaturalearth"))'
+#
+# Versions used for development/testing (any recent CRAN release should work):
+data.table==1.17.8
+ggplot2==4.0.3
+scales==1.4.0
+cowplot==1.2.0
+sf==1.0.21
+rnaturalearth==1.0.1
